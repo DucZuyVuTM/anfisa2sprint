@@ -48,7 +48,8 @@ class Topping(PublishedModel):
 class Wrapper(PublishedModel):
     title = models.CharField(
         max_length=256,
-        verbose_name='Tiêu đề'
+        verbose_name='Tiêu đề',
+        help_text='Tên vỏ kem duy nhất, không quá 256 ký tự'
     )
 
     class Meta:
