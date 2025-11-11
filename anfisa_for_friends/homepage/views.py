@@ -9,7 +9,7 @@ def index(request):
     ice_cream_list = IceCream.objects.values(
         'id',
         'title',
-        'description'
+        'category__title'
     ).filter(
         Q(is_published=True) & (Q(is_on_main=True) | Q(title__contains='пломбир'))
     )
